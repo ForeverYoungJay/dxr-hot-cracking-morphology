@@ -1,0 +1,13 @@
+{
+  "raw_tif_count": 49,
+  "processed_tif_count": 48,
+  "reported_measurement_groups": 20,
+  "qc_pass": 43,
+  "qc_review": 4,
+  "qc_unmatched": 1,
+  "notes": [
+    "Mask = pixels newly changed to zero between raw and processed TIFFs.",
+    "Pixel size is not assumed unless --pixel-size-um is supplied.",
+    "Width metrics use a 4-neighbour Manhattan fallback and are exploratory."
+  ]
+}

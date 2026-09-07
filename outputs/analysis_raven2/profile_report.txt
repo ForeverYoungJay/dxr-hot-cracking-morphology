@@ -1,0 +1,89 @@
+# Data profile: outputs/analysis_raven2/morphology_master.csv
+
+**Shape:** 48 rows × 38 cols
+
+## Columns
+
+| Column | Type | n | missing | summary |
+|---|---|---|---|---|
+| `image_id` | text | 48 | 0 |  |
+| `alloy_code` | categorical | 48 | 0 | 10 levels: 718(8), X(7), 214(6), 120(5), 2024(5) +5 more; min_group_n=3 |
+| `alloy` | categorical | 48 | 0 | 10 levels: Haynes718(8), HaynesX(7), Haynes214(6), Haynes120(5), Al2024(5) +5 more; min_group_n=3 |
+| `family` | categorical | 48 | 0 | 2 levels: Ni(33), Al(15); min_group_n=15 |
+| `speed_code` | ordinal | 48 | 0 | 2 levels: 3(26), 2(22); min_group_n=22 |
+| `speed_m_s` | continuous | 48 | 0 | mean=0.254, sd=0.0504, range=[0.2, 0.3], skew=-0.16 (approximately symmetric) |
+| `power_W` | ordinal | 48 | 0 | 1 levels: 520(48); min_group_n=48 |
+| `replicate` | ordinal | 48 | 0 | 4 levels: 1(20), 2(16), 3(8), 4(4); min_group_n=4 |
+| `width_px` | ordinal | 48 | 0 | 2 levels: 768(42), 1024(6); min_group_n=6 |
+| `height_px` | ordinal | 48 | 0 | 3 levels: 768(27), 512(15), 1024(6); min_group_n=6 |
+| `dtype` | categorical | 48 | 0 | 1 levels: >u2(48); min_group_n=48 |
+| `raw_zero_pixels` | ordinal | 48 | 0 | 7 levels: 0(42), 18529(1), 22947(1), 14881(1), 18399(1) +2 more; min_group_n=1 |
+| `processed_zero_pixels` | continuous | 48 | 0 | mean=1.84e+04, sd=1.07e+04, range=[443, 3.84e+04], skew=-0.01 (approximately symmetric) |
+| `mask_pixels_raw` | continuous | 48 | 0 | mean=1.62e+04, sd=9.75e+03, range=[443, 3.84e+04], skew=0.22 (approximately symmetric) |
+| `component_count_8conn` | continuous | 48 | 0 | mean=8.19, sd=6.3, range=[1, 26], skew=0.81 (moderately skewed) |
+| `largest_component_pixels` | continuous | 48 | 0 | mean=1.09e+04, sd=9.13e+03, range=[268, 3.38e+04], skew=0.93 (moderately skewed); -> log axis |
+| `largest_component_fraction` | continuous | 48 | 0 | mean=0.63, sd=0.244, range=[0.239, 1], skew=0.19 (approximately symmetric) |
+| `width_manhattan_p50_px` | continuous | 48 | 0 | mean=11.5, sd=8.68, range=[4, 36], skew=1.28 (highly skewed); outliers=1 (IQR) |
+| `width_manhattan_p95_px` | continuous | 48 | 0 | mean=35.9, sd=29.1, range=[8, 118], skew=1.20 (highly skewed); outliers=1 (IQR) |
+| `pixel_size_um_assumed` | boolean | 0 | 48 (100%) | 0 levels: ; min_group_n=0 |
+| `raw_image_id` | text | 48 | 0 |  |
+| `reported_pixel_count` | continuous | 47 | 1 (2%) | mean=1.61e+04, sd=9.92e+03, range=[443, 3.84e+04], skew=0.26 (approximately symmetric) |
+| `qc_relative_error` | continuous | 47 | 1 (2%) | mean=0.00414, sd=0.0428, range=[-0.067, 0.278], skew=5.45 (highly skewed); outliers=18 (IQR) |
+| `qc_status` | categorical | 48 | 0 | 3 levels: pass(43), review(4), unmatched(1); min_group_n=1 |
+| `skeleton_pixels` | continuous | 48 | 0 | mean=1.25e+03, sd=697, range=[110, 2.87e+03], skew=0.48 (approximately symmetric) |
+| `skeleton_component_count_8conn` | continuous | 48 | 0 | mean=8.19, sd=6.3, range=[1, 26], skew=0.81 (moderately skewed) |
+| `skeleton_largest_component_pixels` | continuous | 48 | 0 | mean=656, sd=398, range=[53, 1.8e+03], skew=0.98 (moderately skewed); outliers=2 (IQR) |
+| `skeleton_largest_component_fraction` | continuous | 48 | 0 | mean=0.566, sd=0.244, range=[0.22, 1], skew=0.46 (approximately symmetric) |
+| `skeleton_endpoint_pixels` | continuous | 48 | 0 | mean=31.4, sd=21.1, range=[6, 83], skew=0.60 (moderately skewed) |
+| `skeleton_branch_pixels` | continuous | 48 | 0 | mean=408, sd=232, range=[48, 988], skew=0.47 (approximately symmetric) |
+| `skeleton_branch_fraction` | continuous | 48 | 0 | mean=0.328, sd=0.066, range=[0.196, 0.521], skew=0.77 (moderately skewed); outliers=4 (IQR) |
+| `width_euclidean_p50_px` | continuous | 48 | 0 | mean=13.5, sd=9.78, range=[4, 41], skew=1.34 (highly skewed); outliers=2 (IQR) |
+| `width_euclidean_p95_px` | continuous | 48 | 0 | mean=35.3, sd=28.3, range=[8.25, 106], skew=1.17 (highly skewed) |
+| `skeleton_total_edge_length_px` | continuous | 48 | 0 | mean=1.73e+03, sd=950, range=[159, 3.96e+03], skew=0.42 (approximately symmetric) |
+| `skeleton_geodesic_diameter_max_px` | continuous | 48 | 0 | mean=321, sd=127, range=[41, 537], skew=-0.15 (approximately symmetric) |
+| `skeleton_branch_nodes_clustered` | continuous | 48 | 0 | mean=64.6, sd=38.3, range=[8, 165], skew=0.65 (moderately skewed) |
+| `skeleton_branch_nodes_per_length_px` | continuous | 48 | 0 | mean=0.0377, sd=0.00722, range=[0.0181, 0.0507], skew=-0.43 (approximately symmetric); outliers=2 (IQR) |
+| `area_fraction_reconstructed` | continuous | 48 | 0 | mean=0.0333, sd=0.0265, range=[0.000751, 0.0976], skew=0.71 (moderately skewed); -> log axis |
+
+## Group structure
+- Grouped by: `alloy`, `speed_m_s`
+- Number of groups: 20
+- Group size: min=1, median=2, max=4
+- **WARN**: at least one group has n<3 — statistics unreliable; must show all raw points.
+
+## Correlations (Pearson, sorted by |r|)
+- `component_count_8conn` ↔ `skeleton_component_count_8conn` : r = 1.000 (very strong)
+- `mask_pixels_raw` ↔ `reported_pixel_count` : r = 0.999 (very strong)
+- `width_manhattan_p95_px` ↔ `width_euclidean_p95_px` : r = 0.996 (very strong)
+- `skeleton_pixels` ↔ `skeleton_total_edge_length_px` : r = 0.994 (very strong)
+- `width_manhattan_p50_px` ↔ `width_manhattan_p95_px` : r = 0.979 (very strong)
+- `width_manhattan_p50_px` ↔ `width_euclidean_p95_px` : r = 0.977 (very strong)
+- `skeleton_branch_pixels` ↔ `skeleton_total_edge_length_px` : r = 0.975 (very strong)
+- `skeleton_pixels` ↔ `skeleton_branch_nodes_clustered` : r = 0.968 (very strong)
+- `reported_pixel_count` ↔ `area_fraction_reconstructed` : r = 0.953 (very strong)
+- `skeleton_total_edge_length_px` ↔ `skeleton_branch_nodes_clustered` : r = 0.952 (very strong)
+- ... +266 more pairs
+
+## Warnings
+- 列 'alloy_code' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'alloy' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'replicate' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'width_px' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'height_px' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'raw_zero_pixels' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+- 列 'pixel_size_um_assumed' 缺失率 100% — 画图前考虑是否填补、剔除、或在图注中交代。
+- 列 'qc_status' 至少有一个类别 n<10 — 小样本必须展示原始数据点，不要只画均值柱状图。
+
+## Chart suggestions (preliminary)
+- 分类 vs 连续，小样本（每组 n<10）→ **箱线图/小提琴图 + stripplot 叠加原始点**；**避免**只画均值柱状图，会掩盖分布。
+- ≥3 个连续变量 → 相关性热力图（['speed_m_s', 'processed_zero_pixels', 'mask_pixels_raw', 'component_count_8conn', 'largest_component_pixels']）或 pairplot 散点矩阵
+- 分类维度组合数 = 201600（alloy_code, alloy, family, speed_code, power_W, replicate, width_px, height_px, dtype, raw_zero_pixels, pixel_size_um_assumed, qc_status 全交叉），**一张图塞不下**——建议按某一维拆成多面板，或选择子集。
+- largest_component_pixels 跨数个量级（268 ~ 3.38e+04）→ 用对数 y 轴
+- width_manhattan_p50_px 高度偏态（skew=1.28）→ 考虑对数变换或小提琴图代替均值柱图
+- width_manhattan_p95_px 高度偏态（skew=1.20）→ 考虑对数变换或小提琴图代替均值柱图
+- qc_relative_error 高度偏态（skew=5.45）→ 考虑对数变换或小提琴图代替均值柱图
+- width_euclidean_p50_px 高度偏态（skew=1.34）→ 考虑对数变换或小提琴图代替均值柱图
+- width_euclidean_p95_px 高度偏态（skew=1.17）→ 考虑对数变换或小提琴图代替均值柱图
+- area_fraction_reconstructed 跨数个量级（0.000751 ~ 0.0976）→ 用对数 y 轴
+
+> 这是基于数据形态的**初步建议**。最终图型选择必须结合**论证目标**（你想说什么）—— 详见 `references/chart_selection.md`。

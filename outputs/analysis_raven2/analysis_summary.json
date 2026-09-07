@@ -1,0 +1,25 @@
+{
+  "master_rows": 48,
+  "qc_pass_rows": 43,
+  "area_equivalent_pair_count": 49,
+  "area_tolerance_fraction": 0.1,
+  "pca_feature_names": [
+    "skeleton_total_edge_length_px",
+    "skeleton_geodesic_diameter_max_px",
+    "width_euclidean_p95_px",
+    "skeleton_largest_component_fraction",
+    "skeleton_branch_nodes_per_length_px"
+  ],
+  "pca_explained_variance_ratio": [
+    0.8176510203383933,
+    0.08377124531113946,
+    0.0550301961353131,
+    0.03831682555597923,
+    0.005230712659174748
+  ],
+  "notes": [
+    "Primary pair/PCA analyses exclude non-pass QC rows.",
+    "Area is reconstructed mask pixels divided by image dimensions; verify ROI before publication.",
+    "PCA is exploratory and not evidence of physical clusters."
+  ]
+}

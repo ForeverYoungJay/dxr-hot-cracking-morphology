@@ -1,0 +1,10 @@
+severity,issue_type,image_id,detail
+high,missing_processed,214_02_01.tif,Raw TIFF has no processed counterpart.
+high,missing_processed,282_02_01.tif,Raw TIFF has no processed counterpart.
+medium,duplicate_processed,230_03_01.tif,"Processed variants: 230_03_01-1.tif, 230_03_01.tif"
+medium,not_in_measurement_table,282_02_01.tif,Raw image group is absent from Measured Severity.xlsx.
+medium,pixel_count_mismatch,120_03_01.tif,reconstructed=6628; reported=6485.0; relative_error=0.0220508866615266
+medium,pixel_count_mismatch,214_03_02.tif,reconstructed=2296; reported=1796.0; relative_error=0.27839643652561247
+high,unmatched_measurement,230_03_01.tif,reconstructed=22640; reported=; relative_error=
+medium,pixel_count_mismatch,5052_520_03_2.tif,reconstructed=21357; reported=22429.0; relative_error=-0.04779526505862945
+medium,pixel_count_mismatch,7075_520_02_1.tif,reconstructed=29769; reported=31906.0; relative_error=-0.06697799786873943

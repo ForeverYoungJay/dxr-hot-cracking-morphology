@@ -1,0 +1,13 @@
+{
+  "freeze_version": "v1",
+  "manual_review_performed": false,
+  "counts": {
+    "primary": 43,
+    "sensitivity": 4,
+    "exclude": 3
+  },
+  "primary_rule": "automatic qc_status == pass",
+  "sensitivity_rule": "automatic qc_status == review",
+  "exclude_rule": "automatic qc_status == unmatched or missing processed",
+  "caveat": "No manual image review was performed; review images are not used for primary conclusions."
+}

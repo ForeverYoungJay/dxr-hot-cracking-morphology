@@ -1,0 +1,52 @@
+{
+  "rows_used": 43,
+  "alloys": [
+    "Al2024",
+    "Al5052",
+    "Al6061",
+    "Al7075",
+    "Haynes120",
+    "Haynes160",
+    "Haynes214",
+    "Haynes230",
+    "Haynes718",
+    "HaynesX"
+  ],
+  "feature_names": [
+    "skeleton_geodesic_diameter_max_px",
+    "width_euclidean_p95_px",
+    "skeleton_largest_component_fraction",
+    "skeleton_branch_nodes_per_length_px",
+    "skeleton_total_edge_length_px"
+  ],
+  "morphology_response_spearman_log_severity": {
+    "skeleton_geodesic_diameter_max_px": 0.6707943219571127,
+    "width_euclidean_p95_px": 0.7145877378435518,
+    "skeleton_largest_component_fraction": 0.1421020839625491,
+    "skeleton_branch_nodes_per_length_px": -0.4776502567200242,
+    "skeleton_total_edge_length_px": 0.5860767139836908
+  },
+  "loao_log_severity_mae": 0.24908460669624916,
+  "loao_log_severity_rmse": 0.3787253273293534,
+  "loao_log_severity_spearman": 0.9433705829054667,
+  "loao_regime_accuracy": 0.8837209302325582,
+  "loao_regime_confusion_true_by_pred": [
+    [
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      9,
+      2
+    ],
+    [
+      0,
+      3,
+      13
+    ]
+  ],
+  "regime_definition": "training-fold tertiles of log1p(reported_pixel_count)",
+  "caveat": "Exploratory small-n model; area-derived predictors excluded, but target is itself area-based."
+}

@@ -1,0 +1,18 @@
+{
+  "mask_pixels": {
+    "median_relative_change": 0.0,
+    "mean_absolute_relative_change": 0.22804653454666804
+  },
+  "skeleton_pixels": {
+    "median_relative_change": 0.0,
+    "mean_absolute_relative_change": 1.0427418000087008
+  },
+  "skeleton_largest_component_fraction": {
+    "median_relative_change": 0.0,
+    "mean_absolute_relative_change": 0.06672052641799588
+  },
+  "skeleton_branch_fraction": {
+    "median_relative_change": 0.0,
+    "mean_absolute_relative_change": 0.11736013965104662
+  }
+}
